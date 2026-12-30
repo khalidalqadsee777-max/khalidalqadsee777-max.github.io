@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Khaled Al-Qadasi — Video Editor and Digital Marketing Specialist. Advertising video production, social media content and digital marketing.">
+<title>Khaled Al-Qadasi | Video Editor & Digital Marketing Specialist</title>
+<style>
+:root{--bg:#090909;--panel:#121212;--gold:#d7ad55;--gold2:#f0d28b;--white:#f7f5ef;--muted:#aaa69c;--line:#292621}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--white);font-family:Arial,Helvetica,sans-serif;line-height:1.65}
+a{color:inherit;text-decoration:none}.wrap{width:min(1120px,90%);margin:auto}
+header{position:sticky;top:0;z-index:5;background:rgba(9,9,9,.92);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+nav{height:72px;display:flex;align-items:center;justify-content:space-between;gap:20px}.brand{font-weight:800;letter-spacing:.4px}.brand span{color:var(--gold)}
+.navlinks{display:flex;gap:24px;font-size:13px;color:var(--muted)}.navlinks a:hover{color:var(--gold)}
+.lang{border:1px solid var(--gold);background:transparent;color:var(--gold);padding:8px 13px;border-radius:4px;cursor:pointer}
+.hero{min-height:590px;display:grid;grid-template-columns:1.25fr .75fr;align-items:center;gap:50px;padding:80px 0}
+.eyebrow{color:var(--gold);font-size:12px;letter-spacing:3px;text-transform:uppercase;font-weight:bold}
+h1{font-size:clamp(42px,6vw,76px);line-height:1.05;letter-spacing:-2px;margin:18px 0}
+h1 span{color:var(--gold)}.lead{font-size:18px;color:#c5c0b6;max-width:650px}
+.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:30px}.btn{padding:13px 20px;border:1px solid var(--gold);border-radius:4px;font-weight:bold;font-size:13px}.primary{background:var(--gold);color:#111}.secondary{color:var(--gold)}
+.visual{min-height:370px;border:1px solid #4a3b20;border-radius:8px;background:radial-gradient(circle at 50% 38%,#332817 0,#17130d 35%,#101010 72%);display:flex;align-items:center;justify-content:center;text-align:center;padding:28px;position:relative;overflow:hidden}
+.visual:before,.visual:after{content:"";position:absolute;width:220px;height:220px;border:1px solid rgba(215,173,85,.22);transform:rotate(45deg)}.visual:after{width:280px;height:280px}
+.initials{font-size:90px;color:var(--gold);font-weight:800;letter-spacing:-8px;z-index:1}.visual small{display:block;color:var(--muted);letter-spacing:3px;font-size:10px;margin-top:10px}
+section{padding:82px 0;border-top:1px solid var(--line)}.section-kicker{color:var(--gold);font-size:11px;letter-spacing:3px;text-transform:uppercase}
+h2{font-size:clamp(30px,4vw,43px);margin:8px 0 24px}.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:45px}.about-grid p{color:#c2bdb3;margin-top:0}
+.note{border-left:2px solid var(--gold);padding:18px 22px;background:var(--panel);color:#d2cdc3}
+.pills{display:flex;gap:10px;flex-wrap:wrap;margin-top:22px}.pill{border:1px solid var(--line);padding:8px 12px;border-radius:3px;color:#d4cfc5;font-size:12px}
+footer{padding:28px 0;color:var(--muted);font-size:12px;border-top:1px solid var(--line)}
+[dir="rtl"]{font-family:Tahoma,Arial,sans-serif}[dir="rtl"] .note{border-left:0;border-right:2px solid var(--gold);text-align:right}[dir="rtl"] .hero,[dir="rtl"] .about-grid{text-align:right}
+@media(max-width:760px){.navlinks{display:none}.hero{grid-template-columns:1fr;padding:55px 0;gap:30px}.visual{min-height:260px}.about-grid{grid-template-columns:1fr;gap:20px}section{padding:58px 0}h1{letter-spacing:-1px}}
+
+.service-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:32px}
+.service-card{background:var(--panel);border:1px solid var(--line);border-radius:6px;padding:24px;min-height:245px;transition:border-color .2s,transform .2s}
+.service-card:hover{border-color:var(--gold);transform:translateY(-3px)}
+.service-no{font-size:12px;letter-spacing:2px;color:var(--gold)}
+.service-card h3{font-size:19px;line-height:1.3;margin:18px 0 10px}
+.service-card p{font-size:14px;color:#bdb8ae;margin:0 0 20px}
+.service-card small{font-size:11px;color:var(--gold2);letter-spacing:.3px}
+[dir="rtl"] .service-card{text-align:right}
+@media(max-width:850px){.service-grid{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:560px){.service-grid{grid-template-columns:1fr}.service-card{min-height:auto}}
+
+
+.case-layout{display:grid;grid-template-columns:.85fr 1.15fr;gap:30px;align-items:center;margin-top:28px}
+.case-video{background:#000;border:1px solid #4a3b20;border-radius:7px;overflow:hidden;max-width:380px;margin:auto;width:100%}
+.case-video video{display:block;width:100%;max-height:650px;background:#000}
+.case-copy h3{font-size:25px;line-height:1.3;margin:12px 0}
+.case-copy p,.case-grid p{color:#c2bdb3;font-size:14px}
+.case-tag{font-size:10px;letter-spacing:2px;color:var(--gold)}
+.case-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:16px;margin-top:30px}
+.case-grid>div{padding:20px;background:var(--panel);border:1px solid var(--line);border-radius:5px}
+.case-grid b{color:var(--gold2);font-size:14px}
+[dir="rtl"] .case-copy,[dir="rtl"] .case-grid{text-align:right}
+@media(max-width:760px){.case-layout{grid-template-columns:1fr}.case-grid{grid-template-columns:1fr}.case-video{max-width:330px}}
+
+</style>
+</head>
+<body>
+<header><div class="wrap"><nav>
+<a class="brand" href="#home">KHALED <span>AL-QUDASI</span></a>
+<div class="navlinks"><a href="#home" data-en="Home" data-ar="الرئيسية">Home</a><a href="#about" data-en="About" data-ar="نبذة عني">About</a><a href="#services" data-en="Services" data-ar="الخدمات">Services</a><a href="#video-production" data-en="Work" data-ar="أعمالي">Work</a><a href="#contact" data-en="Contact" data-ar="تواصل">Contact</a><a href="#ai-video" data-en="AI Video" data-ar="فيديو الذكاء الاصطناعي">AI Video</a></div>
+<button class="lang" id="langBtn" type="button">العربية</button>
+</nav></div></header>
+<main id="content" lang="en" dir="ltr">
+<div class="wrap">
+<section class="hero" id="home" style="border:0">
+<div>
+<div class="eyebrow" data-en="Creative video & digital marketing" data-ar="إنتاج الفيديو والتسويق الرقمي">Creative video & digital marketing</div>
+<h1 data-en="Khaled<br><span>Al-Qadasi</span>" data-ar="خالد<br><span>القدسي</span>">Khaled<br><span>Al-Qadasi</span></h1>
+<p class="lead" data-en="Video Editor & Digital Marketing Specialist" data-ar="محرر فيديو ومتخصص في التسويق الرقمي">Video Editor & Digital Marketing Specialist</p>
+<p class="lead" style="font-size:15px" data-en="I create engaging advertising videos and social media content, combining creative storytelling, visual design and practical digital marketing." data-ar="أصنع فيديوهات إعلانية ومحتوى جذاباً لمنصات التواصل الاجتماعي، من خلال الجمع بين السرد الإبداعي والتصميم المرئي والتسويق الرقمي العملي.">I create engaging advertising videos and social media content, combining creative storytelling, visual design and practical digital marketing.</p>
+<div class="actions"><a class="btn primary" href="#about" data-en="Explore my profile" data-ar="تعرّف على ملفي المهني">Explore my profile</a><a class="btn secondary" href="mailto:khalidalqadsee777@gmail.com" data-en="Contact me" data-ar="تواصل معي">Contact me</a></div>
+</div>
+<div class="visual profile-photo" aria-label="Professional portrait of Khaled Al-Qadasi"><img src="khaled-profile.jpg" alt="Khaled Al-Qadasi" style="width:100%;height:100%;max-height:430px;object-fit:cover;object-position:center 28%;border-radius:6px;position:absolute;inset:0"><div style="position:absolute;z-index:2;bottom:14px;left:14px;right:14px;background:rgba(9,9,9,.78);padding:10px;border:1px solid rgba(215,173,85,.5);border-radius:4px"><strong style="color:#f0d28b">Khaled Al-Qadasi</strong><small style="display:block;color:#eee;letter-spacing:1px">VIDEO EDITOR & DIGITAL MARKETING</small></div></div>
+</section>
+<section id="about">
+<div class="section-kicker" data-en="A little about me" data-ar="نبذة مهنية">A little about me</div>
+<h2 data-en="Creative thinking. Practical execution." data-ar="فكر إبداعي وتنفيذ عملي.">Creative thinking. Practical execution.</h2>
+<div class="about-grid">
+<div>
+<p data-en="I am a fourth-year Communications Engineering student at Taiz University, Yemen, building practical experience in video editing, advertising content and digital marketing through hands-on projects." data-ar="أنا طالب في السنة الرابعة بتخصص هندسة الاتصالات في جامعة تعز – اليمن، وأعمل على بناء خبرة عملية في تحرير الفيديو وصناعة المحتوى الإعلاني والتسويق الرقمي من خلال مشاريع تطبيقية.">I am a fourth-year Communications Engineering student at Taiz University, Yemen, building practical experience in video editing, advertising content and digital marketing through hands-on projects.</p>
+<p data-en="I apply these skills to a real business project in Yemeni honey production and marketing, using it as a practical environment to develop brand content, promotional videos and social media communication. I am interested in remote opportunities with companies and clients across Saudi Arabia and the Gulf." data-ar="أطبّق هذه المهارات في مشروعي التجاري الحقيقي لإنتاج وتسويق العسل اليمني، وأستخدمه كبيئة عملية لتطوير محتوى العلامة التجارية والفيديوهات الترويجية والتواصل عبر منصات التواصل. أستهدف فرص العمل عن بُعد مع الشركات والعملاء في السعودية ودول الخليج.">I apply these skills to a real business project in Yemeni honey production and marketing, using it as a practical environment to develop brand content, promotional videos and social media communication. I am interested in remote opportunities with companies and clients across Saudi Arabia and the Gulf.</p>
+</div>
+<div>
+<div class="note" data-en="My focus is on creating content that serves a clear business purpose: presenting products, communicating value and encouraging meaningful customer action. The work displayed in this portfolio will distinguish real projects from practice concepts." data-ar="أركز على صناعة محتوى يخدم هدفاً تجارياً واضحاً: تقديم المنتجات، وإيصال قيمتها، وتشجيع العملاء على اتخاذ خطوة فعلية. وسأوضح في هذا المعرض الفرق بين المشاريع الحقيقية والنماذج التدريبية.">My focus is on creating content that serves a clear business purpose: presenting products, communicating value and encouraging meaningful customer action. The work displayed in this portfolio will distinguish real projects from practice concepts.</div>
+<div class="pills"><span class="pill">CapCut</span><span class="pill">Canva</span><span class="pill">Google Flow / Veo</span><span class="pill">AI-assisted workflows</span><span class="pill">Remote-ready</span></div>
+</div>
+</div>
+</section>
+
+<section id="services">
+<div class="section-kicker" data-en="What I can do" data-ar="ما الذي أقدمه">What I can do</div>
+<h2 data-en="Services & capabilities" data-ar="الخدمات والقدرات المهنية">Services & capabilities</h2>
+<p class="lead" style="font-size:16px" data-en="Creative production and practical digital marketing support for brands, products and growing businesses." data-ar="إنتاج إبداعي ودعم عملي في التسويق الرقمي للعلامات التجارية والمنتجات والمشاريع الناشئة.">Creative production and practical digital marketing support for brands, products and growing businesses.</p>
+<div class="service-grid">
+<article class="service-card"><div class="service-no">01</div><h3 data-en="Advertising Video Editing" data-ar="مونتاج الفيديوهات الإعلانية">Advertising Video Editing</h3><p data-en="Editing promotional videos and short-form ads with pacing, transitions, sound, captions and a clear call to action." data-ar="مونتاج الفيديوهات الترويجية والإعلانات القصيرة مع ضبط الإيقاع والانتقالات والصوت والنصوص وعبارة تحث المشاهد على اتخاذ إجراء.">Editing promotional videos and short-form ads with pacing, transitions, sound, captions and a clear call to action.</p><small>CapCut · AI tools</small></article>
+<article class="service-card"><div class="service-no">02</div><h3 data-en="AI-Assisted Video Creation" data-ar="إنتاج الفيديو باستخدام الذكاء الاصطناعي">AI-Assisted Video Creation</h3><p data-en="Developing visual concepts and generating supporting video scenes with AI tools, then integrating and refining them into an advertising edit." data-ar="تطوير الأفكار المرئية وإنشاء مشاهد فيديو مساعدة بأدوات الذكاء الاصطناعي، ثم دمجها وتحسينها ضمن مونتاج إعلاني متكامل.">Developing visual concepts and generating supporting video scenes with AI tools, then integrating and refining them into an advertising edit.</p><small>Google Flow / Veo · AI tools · CapCut</small></article>
+<article class="service-card"><div class="service-no">03</div><h3 data-en="Social Media Designs" data-ar="تصميم محتوى منصات التواصل">Social Media Designs</h3><p data-en="Designing promotional posts, campaign creatives and branded visual content for social media platforms." data-ar="تصميم المنشورات الترويجية والمواد الإبداعية للحملات والمحتوى المرئي المتوافق مع هوية العلامة التجارية.">Designing promotional posts, campaign creatives and branded visual content for social media platforms.</p><small>Canva · AI tools</small></article>
+<article class="service-card"><div class="service-no">04</div><h3 data-en="Facebook Advertising Campaigns" data-ar="الحملات الإعلانية على فيسبوك">Facebook Advertising Campaigns</h3><p data-en="Supporting campaign planning, audience selection, ad creative preparation, campaign setup and performance monitoring through Meta advertising tools." data-ar="المساهمة في تخطيط الحملات واختيار الجمهور وتجهيز المواد الإعلانية وإعداد الحملات ومتابعة مؤشرات الأداء عبر أدوات إعلانات ميتا.">Supporting campaign planning, audience selection, ad creative preparation, campaign setup and performance monitoring through Meta advertising tools.</p><small>Facebook · Meta Ads</small></article>
+<article class="service-card"><div class="service-no">05</div><h3 data-en="Digital Marketing Content" data-ar="محتوى التسويق الرقمي">Digital Marketing Content</h3><p data-en="Creating content ideas and promotional messages designed around product value, customer needs and campaign objectives." data-ar="إعداد أفكار المحتوى والرسائل الترويجية بناءً على قيمة المنتج واحتياجات العملاء وأهداف الحملة.">Creating content ideas and promotional messages designed around product value, customer needs and campaign objectives.</p><small>Content planning · Copywriting</small></article>
+<article class="service-card"><div class="service-no">06</div><h3 data-en="Social Media Support" data-ar="دعم إدارة منصات التواصل">Social Media Support</h3><p data-en="Preparing platform-ready content and helping organize publishing activities and customer communication." data-ar="تجهيز المحتوى للنشر على المنصات والمساعدة في تنظيم أنشطة النشر والتواصل مع العملاء.">Preparing platform-ready content and helping organize publishing activities and customer communication.</p><small>Social media · Content coordination</small></article>
+</div>
+<div class="note" style="margin-top:26px" data-en="Portfolio accuracy note: These are the services I am building and demonstrating through practical projects. Specific client results, campaign metrics and professional experience will only be added when verified." data-ar="ملاحظة للمصداقية: هذه الخدمات التي أعمل على تطويرها وإثباتها من خلال مشاريع عملية. لن نضيف نتائج عملاء أو مؤشرات حملات أو خبرات وظيفية إلا بعد التحقق منها.">Portfolio accuracy note: These are the services I am building and demonstrating through practical projects. Specific client results, campaign metrics and professional experience will only be added when verified.</div>
+</section>
+
+</div>
+</main>
+<footer><div class="wrap">© <span id="year">2026</span> Khaled Al-Qadasi. Portfolio draft — contact details and verified work samples to be added.</div></footer>
+<script>
+const btn=document.getElementById('langBtn'), root=document.getElementById('content');
+let lang='en';
+btn.addEventListener('click',()=>{
+ lang=lang==='en'?'ar':'en';
+ root.lang=lang;root.dir=lang==='ar'?'rtl':'ltr';
+ document.querySelectorAll('[data-en]').forEach(el=>el.innerHTML=el.dataset[lang]);
+ btn.textContent=lang==='en'?'العربية':'English';
+});
+document.getElementById('year').textContent=new Date().getFullYear();
+</script>
+</body>
+</html>
